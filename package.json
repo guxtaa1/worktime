@@ -1,0 +1,39 @@
+{
+  "name": "@gustavo-ro/worktime",
+  "version": "0.1.0",
+  "description": "Business time & SLA-ready date math for Node/Edge, TZ & DST safe. ISO durations, i18n, ESM+CJS.",
+  "license": "ISC",
+  "author": "Gustavo Rodrigues Oliveira",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "worktime": "bin/worktime.mjs"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint 'src/**/*.ts'",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "eslint": "^9.9.0",
+    "tsup": "^8.2.4",
+    "typescript": "^5.6.2",
+    "vitest": "^2.0.5"
+  }
+}
