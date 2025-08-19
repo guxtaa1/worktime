@@ -1,8 +1,26 @@
 # @gustavo-ro/worktime
 
-[![npm](https://img.shields.io/npm/v/@gustavo-ro/worktime)](https://www.npmjs.com/package/@gustavo-ro/worktime)
-[![CI](https://github.com/gustavo-ro/worktime/actions/workflows/ci.yml/badge.svg)](https://github.com/gustavo-ro/worktime/actions)
-[![types](https://img.shields.io/npm/types/@gustavo-ro/worktime)](https://www.typescriptlang.org/)
+<p align="left">
+  <!-- npm (só aparece após publicar) -->
+  <a href="https://www.npmjs.com/package/%40gustavo-ro%2Fworktime">
+    <img alt="npm" src="https://img.shields.io/npm/v/%40gustavo-ro%2Fworktime?label=npm">
+  </a>
+  <a href="https://www.npmjs.com/package/%40gustavo-ro%2Fworktime">
+    <img alt="downloads" src="https://img.shields.io/npm/dm/%40gustavo-ro%2Fworktime.svg">
+  </a>
+  <a href="https://bundlephobia.com/package/%40gustavo-ro%2Fworktime">
+    <img alt="bundle size" src="https://img.shields.io/bundlephobia/minzip/%40gustavo-ro%2Fworktime">
+  </a>
+  <!-- types: badge estático só pra comunicar -->
+  <img alt="types" src="https://img.shields.io/badge/TS-Types-informational">
+  <!-- CI: seu repo -->
+  <a href="https://github.com/guxtaa1/worktime/actions/workflows/ci.yml">
+    <img alt="CI" src="https://github.com/guxtaa1/worktime/actions/workflows/ci.yml/badge.svg?branch=main">
+  </a>
+  <a href="./LICENSE">
+    <img alt="license" src="https://img.shields.io/github/license/guxtaa1/worktime.svg">
+  </a>
+</p>
 
 SLA-ready date math: horário útil (business time) com fuso IANA, feriados, intervalos, ISO 8601 durations, i18n simples. Funciona em Node/Deno/Bun/Edge. ESM + CJS, typings TS e CLI.
 
