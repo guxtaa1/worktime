@@ -1,6 +1,6 @@
 {
   "name": "@guxtaa1/worktime",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Business time & SLA-ready date math for Node/Edge, TZ & DST safe. ISO durations, i18n, ESM+CJS.",
   "license": "ISC",
   "author": "Gustavo Rodrigues Oliveira",
