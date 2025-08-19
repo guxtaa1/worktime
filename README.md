@@ -45,7 +45,9 @@ npm i @guxtaa1/worktime
 pnpm add @guxtaa1/worktime
 # ou
 bun add @guxtaa1/worktime
-🔥 TL;DR (2 minutos)
+
+## 🔥 TL;DR (2 minutos)
+
 ts
 Copiar
 Editar
@@ -81,7 +83,8 @@ console.log(formatHuman(sla, { locale: 'pt-BR', style: 'long' }));
 
 const due = addBusinessTime('2025-08-22T16:00Z', { hours: 4 }, opts);
 // -> próxima segunda ~12:00 local (com almoço e fds considerados)
-✅ Features
+
+##  ✅ Features
 📊 diff 24/7 com unidades e arredondamento
 
 🏢 Business time (SLA): businessDiff e addBusinessTime
@@ -94,7 +97,7 @@ const due = addBusinessTime('2025-08-22T16:00Z', { hours: 4 }, opts);
 
 💻 CLI opcional (npx worktime)
 
-📚 API (resumo)
+##  📚 API (resumo)
 ts
 Copiar
 Editar
@@ -139,7 +142,7 @@ function formatISODuration(d: Duration): string;          // 'P1DT2H30M'
 function formatHuman(d: Duration, opts?: { locale?: string; style?: 'long'|'compact' }): string;
 👉 Veja Receitas abaixo.
 
-🍳 Receitas de uso (prontas)
+## 🍳 Receitas de uso (prontas)
 1) SLA 8h úteis entre abertura e fechamento
 
 ts
@@ -165,12 +168,14 @@ Copiar
 Editar
 formatHuman({ days:1, hours:3, minutes:30 }, { locale:'pt-BR', style:'long' });
 // "1 dia, 3 horas e 30 minutos"
-🛠️ CLI
+
+## 🛠️ CLI
 bash
 Copiar
 Editar
 npx worktime diff --from "2025-08-22 16:00Z" --to "2025-08-25 16:30Z" --units days,hours,minutes
-🗺️ Roadmap
+
+## 🗺️ Roadmap
  nextBusinessMoment(after, opts)
 
  isBusinessTime(date, opts) público
@@ -185,7 +190,7 @@ npx worktime diff --from "2025-08-22 16:00Z" --to "2025-08-25 16:30Z" --units da
 
  Benchmarks + docs site
 
-🤝 Contribuindo
+## 🤝 Contribuindo
 PRs e issues são super bem-vindos 🙌
 
 bash
@@ -194,5 +199,6 @@ Editar
 npm test       # testes
 npm run lint   # lint
 npm run build  # build
-📜 Licença
+
+## 📜 Licença
 ISC © Gustavo Rodrigues Oliveira
